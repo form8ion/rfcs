@@ -22,7 +22,7 @@
     "ban-sensitive-files": "1.10.11",
     "cz-conventional-changelog": "6.1.3",
     "husky": "9.1.7",
-    "lockfile-lint": "5.1.1",
+    "lockfile-lint": "5.1.2",
     "npm-run-all2": "9.1.0",
     "remark-cli": "12.0.1",
     "remark-toc": "9.0.0"
